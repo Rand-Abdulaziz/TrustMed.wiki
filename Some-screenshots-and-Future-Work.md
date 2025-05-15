@@ -3,31 +3,29 @@ Here are some screenshots of the application:
 
 ### Screenshot 1: Home Page
 
-![](./public/img/database.png)
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/home_page.png)
 
 ### Screenshot 2: Reviews Page
 
-![Reviews Page](./public/img/reviews_page.png)
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/reviews_page.png)
 
 ### Screenshot 3: Doctors Page For Guests
 
-![Doctors Page For Guests](./public/img/doctors_page(Gust).png)
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/doctors_page(Gust).png)
 
 ### Screenshot 4: Doctors Page For Users
 
-![Doctors Page For Users](./public/img/doctors_page(Users).png)
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/doctors_page(Users).png)
 
 ### Screenshot 5: Contact Page
 
-![Contact Page](./public/img/Contact_page.png)
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/Contact_page.png)
 
 ### Screenshot 6: Authentication
-
-![Authentication](./public/img/athuntication_page.png)
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/athuntication_page.png)
 
 ### Screenshot 7: Database (Doctors Collection)
-
-![Database (Doctors Collection)](./public/img/database.png)
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/database.png)
 
 # Future Work
 •	Location-based Services: Add functionality to directly find doctors via a map, allowing users to easily see nearby doctors and hospitals.<br>
