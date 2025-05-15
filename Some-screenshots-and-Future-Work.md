@@ -1,26 +1,33 @@
 # Some screenshots
+Here are some screenshots of the application:
 
 ### Screenshot 1: Home Page
-This is how the homepage looks,
+This is how the homepage looks.
 ![Home Page](public/img/home_page.png)
 
 ### Screenshot 2: Reviews Page
-![Home Page](./public/img/reviews_page.png)
+This shows the page where users can leave reviews.
+![Reviews Page](./public/img/reviews_page.png)
 
-### Screenshot 3: Doctors Page For Gusts
-![Home Page](./public/img/doctors_page(Gust).png)
+### Screenshot 3: Doctors Page For Guests
+This is the Doctors page as viewed by guests.
+![Doctors Page For Guests](./public/img/doctors_page(Gust).png)
 
 ### Screenshot 4: Doctors Page For Users
-![Home Page](./public/img/doctors_page(Users).png)
+This is the Doctors page for authenticated users.
+![Doctors Page For Users](./public/img/doctors_page(Users).png)
 
-### Screenshot 5: Contact Page 
-![Home Page](./public/img/Contact_page.png)
+### Screenshot 5: Contact Page
+This is the Contact page where users can get in touch.
+![Contact Page](./public/img/Contact_page.png)
 
-### Screenshot 6: Athuntication
-![Home Page](./public/img/athuntication_page.png)
+### Screenshot 6: Authentication
+This page handles user authentication.
+![Authentication](./public/img/athuntication_page.png)
 
-### Screenshot 7: Database (Doctros Collection)
-![Home Page](./public/img/database.png)
+### Screenshot 7: Database (Doctors Collection)
+This is a screenshot showing the Doctors collection in the database.
+![Database (Doctors Collection)](./public/img/database.png)
 
 # Future Work
 •	Location-based Services: Add functionality to directly find doctors via a map, allowing users to easily see nearby doctors and hospitals.<br>
