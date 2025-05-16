@@ -14,22 +14,26 @@ Here are some screenshots of the application:
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/reviews_page.png)
 
-### Screenshot 4: Doctors Page For Guests
+### Screenshot 4: Add Reviews 
+
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/addReview.png)
+
+### Screenshot 5: Doctors Page For Guests
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/doctors_page(Gust).png)
 
-### Screenshot 5: Doctors Page For Users
+### Screenshot 6: Doctors Page For Users
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/doctors_page(Users).png)
 
-### Screenshot 6: Contact Page
+### Screenshot 7: Contact Page
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/Contact_page.png)
 
-### Screenshot 7: Authentication
+### Screenshot 8: Authentication
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/athuntication_page.png)
 
-### Screenshot 8: Database (Doctors Collection)
+### Screenshot 9: Database (Doctors Collection)
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/database.png)
 
 # Future Work
