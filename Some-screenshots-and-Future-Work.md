@@ -1,30 +1,35 @@
 # Some screenshots
 Here are some screenshots of the application:
 
+
 ### Screenshot 1: Home Page
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/home_page.png)
 
-### Screenshot 2: Reviews Page
+### Screenshot 2: Dashboard for users
+
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/dashboard.png)
+
+### Screenshot 3: Reviews Page
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/reviews_page.png)
 
-### Screenshot 3: Doctors Page For Guests
+### Screenshot 4: Doctors Page For Guests
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/doctors_page(Gust).png)
 
-### Screenshot 4: Doctors Page For Users
+### Screenshot 5: Doctors Page For Users
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/doctors_page(Users).png)
 
-### Screenshot 5: Contact Page
+### Screenshot 6: Contact Page
 
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/Contact_page.png)
 
-### Screenshot 6: Authentication
+### Screenshot 7: Authentication
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/athuntication_page.png)
 
-### Screenshot 7: Database (Doctors Collection)
+### Screenshot 8: Database (Doctors Collection)
 ![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/database.png)
 
 # Future Work
