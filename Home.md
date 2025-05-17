@@ -21,3 +21,5 @@ Our website offers a unique feature that sets it apart from existing platforms: 
 For example, a university student can generate a health report through the platform and, if needed, send it directly to the relevant department or health service responsible for student health cases. This feature provides an efficient way to share personal health reports, making it easier for users to communicate with institutions or healthcare providers without the need for intermediaries.
 
 # Flow chart
+
+![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/FlowChart.jpg)
