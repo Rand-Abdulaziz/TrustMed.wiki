@@ -12,9 +12,9 @@
 
 # Team Members
 
-Rand Abdulaziz AL-khuzaiem 442013948<br>
-Nada  AL-turki 444008569<br>
-Dana AL-shehri 442014081<br>
+Rand Abdulaziz AL-khuzaiem <br>
+Nada  AL-turki <br>
+Dana AL-shehri <br>
 
 Rand: Responsible for building the general pages using CSS and JavaScript, creating the doctor page content, implementing authentication, integrating with the database, inserting doctor data into the database, and working with Node.js and Express.js. She is also responsible for writing the README file and wiki.<br>
 
