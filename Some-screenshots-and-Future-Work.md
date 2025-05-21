@@ -1,36 +1,3 @@
-# Some screenshots
-Here are some screenshots of the application:
-
-
-### Screenshot 1: Home Page
-
-![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/home_page.ppng)
-
-### Screenshot 2: Dashboard for users
-
-![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/dashboard.ppng)
-
-### Screenshot 3: Reviews Page
-
-![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/reviews_page.ppng)
-
-### Screenshot 4: Add Reviews 
-
-![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/addReview.png)
-
-### Screenshot 5: Doctors Page For Guests
-
-![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/doctors_page(Gust).ppng)
-
-### Screenshot 6: Doctors Page For Users
-
-![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/doctors_page(Users).png)
-
-### Screenshot 7: Contact Page
-
-![](https://github.com/Rand-Abdulaziz/WepProject/blob/main/public/img/Contact_page.ppng)
-
-
 # Future Work
 •	Location-based Services: Add functionality to directly find doctors via a map, allowing users to easily see nearby doctors and hospitals.<br>
 •	Doctor Filtering: Enable users to filter doctors based on their ratings from 1 to 5 to find the most highly rated professionals.<br>
